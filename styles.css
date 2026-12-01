@@ -302,3 +302,24 @@ a.zoom{display:block;cursor:zoom-in}
 .cards4 .blog-card .card-body{padding:22px 22px 24px}
 @media (max-width:1100px){.cards4 > *{flex-basis:calc((100% - 24px)/2)}}
 @media (max-width:600px){.cards4 > *{flex-basis:100%}}
+
+/* Gentleman's Guide */
+.blog-post-header .author-portrait{display:block;width:180px;height:180px;margin:0 auto 32px;border-radius:50%;overflow:hidden;border:1px solid var(--gold);box-shadow:0 0 0 6px rgba(201,169,97,.08),0 20px 50px rgba(0,0,0,.5)}
+.blog-post-header .author-portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.blog-post-header .byline{font-family:var(--caps);font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--silver);margin:0 auto 18px}
+.blog-post-content .part-tagline{color:var(--muted);font-style:italic;margin-top:-.4em}
+.blog-post-content .realm-label{font-family:var(--caps);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:2.6em 0 0}
+.blog-post-content .realm-label + h3{margin-top:.3em}
+.blog-post-content h3 .district{display:block;font-family:var(--body,inherit);font-style:italic;font-size:.72em;color:var(--muted);font-weight:400;margin-top:4px}
+.blog-post-content .recommendation strong{color:var(--gold-bright)}
+.blog-post-content .signoff{text-align:right;margin:2em 0;color:var(--muted)}
+.blog-post-content .signoff p{margin:0 0 .3em}
+.blog-post-content .signoff strong{display:block;font-family:var(--display);font-size:1.6em;font-style:italic;color:var(--gold-bright);margin:.2em 0}
+.feature-card > .blog-card{flex-basis:min(760px,100%);flex-direction:row}
+.feature-card > .blog-card img{width:38%;aspect-ratio:4/5;object-position:50% 20%}
+.feature-card > .blog-card .card-body{justify-content:center;padding:32px 36px}
+.feature-card > .blog-card h3{font-size:32px}
+@media (max-width:600px){.feature-card > .blog-card{flex-direction:column}.feature-card > .blog-card img{width:100%;aspect-ratio:1}}
+.blog-post-content > p.salutation::first-letter{float:none;font-size:inherit;padding:0;color:inherit;font-family:inherit;line-height:inherit}
+.blog-post-content .salutation{font-family:var(--display);font-style:italic;font-size:1.35em;color:var(--gold-bright)}
+.blog-post-content .post-figure img{max-height:85vh;width:auto;max-width:100%;margin-left:auto;margin-right:auto}
