@@ -23,3 +23,10 @@ They need only Python 3 and nothing else.
 5. Run `python3 tools/check_links.py`, look at the page locally with `python3 -m http.server`, then commit and push.
 
 Nav changes have to go in every page. Script them with a find/replace across all `index.html` files.
+
+## Notes
+
+- Any `<a class="zoom" href="big.jpg"><img ...></a>` opens in the on-page viewer (`lightbox.js`, included on every page).
+  Clicking the open image toggles full size.
+- Don't use `sips -c ... --cropOffset` to crop. It ignores the offset and crops from the centre.
+  Use Python's PIL instead: `Image.open(p).crop((left, top, right, bottom))`.
