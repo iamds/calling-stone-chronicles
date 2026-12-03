@@ -354,3 +354,32 @@ html.lightbox-lock{overflow:hidden}
 .footer .footer-follow a{font-family:var(--caps);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid rgba(201,169,97,.4);padding-bottom:3px}
 .footer .footer-follow a:hover{color:var(--gold-bright);border-color:var(--gold-bright)}
 .lightbox-close:focus:not(:focus-visible){outline:none}
+
+/* ---------- Social links ---------- */
+.ico{display:inline-block;width:18px;height:18px;flex:none;background:currentColor;-webkit-mask-position:center;mask-position:center;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.ico-bookbub{-webkit-mask-image:url(images/icons/bookbub.svg);mask-image:url(images/icons/bookbub.svg)}
+.ico-youtube{-webkit-mask-image:url(images/icons/youtube.svg);mask-image:url(images/icons/youtube.svg)}
+.ico-facebook{-webkit-mask-image:url(images/icons/facebook.svg);mask-image:url(images/icons/facebook.svg)}
+.ico-instagram{-webkit-mask-image:url(images/icons/instagram.svg);mask-image:url(images/icons/instagram.svg)}
+.ico-tiktok{-webkit-mask-image:url(images/icons/tiktok.svg);mask-image:url(images/icons/tiktok.svg)}
+.ico-threads{-webkit-mask-image:url(images/icons/threads.svg);mask-image:url(images/icons/threads.svg)}
+.ico-goodreads{-webkit-mask-image:url(images/icons/goodreads.svg);mask-image:url(images/icons/goodreads.svg)}
+.social-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.social-links a{display:inline-flex;align-items:center;gap:10px;padding:11px 18px;border:1px solid var(--line-strong);border-radius:999px;font-family:var(--caps);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-bright);background:rgba(201,169,97,.05);transition:background .2s,border-color .2s,color .2s}
+.social-links a:hover{background:rgba(201,169,97,.14);border-color:var(--gold-bright);color:#fff}
+.footer .footer-follow{margin:0 0 10px;font-family:var(--caps);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.footer-social{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 0 26px}
+.footer-social a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid var(--line-strong);border-radius:50%;color:var(--gold);transition:background .2s,color .2s,border-color .2s}
+.footer-social a:hover{background:rgba(201,169,97,.14);color:var(--gold-bright);border-color:var(--gold-bright)}
+/* Homepage announcement */
+.announce{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(to bottom,rgba(107,74,146,.08),rgba(201,169,97,.04))}
+.announce-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center}
+.announce-text .eyebrow{margin-bottom:12px}
+.announce-text h2{font-size:clamp(34px,4vw,50px);margin:0 0 20px;line-height:1.1}
+.announce-text p{color:#d6d4cd;margin:0 0 16px}
+.announce-text .tagline{font-family:var(--display);font-style:italic;font-size:24px;color:var(--gold-bright);margin:22px 0 26px}
+.announce-text .buttons{justify-content:flex-start}
+.announce .video figcaption{margin-top:12px}
+.announce-follow{margin-top:56px;padding-top:40px;border-top:1px solid var(--line);text-align:center}
+.announce-follow h3{font-family:var(--caps);font-size:15px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 22px}
+@media (max-width:900px){.announce-grid{grid-template-columns:1fr;gap:36px}.announce-text{text-align:center}.announce-text .buttons{justify-content:center}}
