@@ -389,3 +389,7 @@ html.lightbox-lock{overflow:hidden}
 .episodes .ep-num{display:block;font-family:var(--caps);font-style:normal;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
 .episodes figcaption{font-size:22px;color:var(--text)}
 #writers-workshop{scroll-margin-top:70px}
+/* Captioned figures in articles */
+.blog-post-content figure.post-figure{margin:0;text-align:center}
+.blog-post-content figure.post-figure img{display:block}
+.blog-post-content figure.post-figure figcaption{font-family:var(--caps);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:-1.2em 0 2em}
