@@ -393,3 +393,6 @@ html.lightbox-lock{overflow:hidden}
 .blog-post-content figure.post-figure{margin:0;text-align:center}
 .blog-post-content figure.post-figure img{display:block}
 .blog-post-content figure.post-figure figcaption{font-family:var(--caps);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:-1.2em 0 2em}
+.announce-cover{display:block;justify-self:center;width:min(340px,100%);cursor:pointer}
+.announce-cover img{display:block;width:100%;border-radius:3px;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px var(--line);transition:transform .3s}
+.announce-cover:hover img{transform:translateY(-4px)}
